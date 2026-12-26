@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tmcw/togeojson": "^7.1.4",
+    "maplibre-gl": "^6.23.1"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}
